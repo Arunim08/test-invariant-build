@@ -1,0 +1,32 @@
+# Build artifacts
+target/
+build/
+dist/
+*.o
+*.so
+
+# Dependencies
+node_modules/
+venv/
+vendor/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Environment
+.env
+.env.local
+
+# Docker
+*.tar
+docker-compose.override.yaml
+
+# Logs
+*.log
